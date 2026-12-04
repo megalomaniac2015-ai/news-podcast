@@ -1,0 +1,82 @@
+A: Hello, this is the Southeast Asia News Briefing. Here are the top stories for December 05, 2026.
+A: Now, BBC Asia.
+A: Unconscious man saved from oncoming train in last-second rescue.
+B: Unconscious man saved from oncoming train in last-second rescue Video footage shows the moment an unconscious motorcyclist in Da Nang, Vietnam was pulled from railway tracks mere seconds before a train came through.
+B: The man was riding a motorbike, and was knocked unconscious when he hit a level crossing barrier, falling onto the nearby train tracks. He was rescued by somebody passing by. The motorcyclist was taken to hospital with three broken ribs, according to local media reports.
+A: Now, The Diplomat.
+A: The Borders of Asia’s Digital Infrastructure: Can Singapore Regulate What It Does Not Own?.
+B: For all of its seemingly borderless nature, the cloud has a geography problem. Singapore’s ambition to remain Southeast Asia’s leading hub for cloud computing and artificial intelligence means that the borders of the country’s digital infrastructure are increasingly getting blurred.
+B: Across the Causeway, in no small part owing to constraints on Singaporean land and energy, the neighboring Malaysian state of Johor has for years been experiencing a rapid growth of data center capacity. So far, so neighborly.
+B: But this expansion means that countries with different regulatory regimes are becoming increasingly intertwined: computing infrastructure may sit in Malaysia while the services it supports are used in Singapore, raising the question of how far a country can regulate an essential digital service it obviously does not fully control.
+B: The idea is sound.
+B: Yet the emerging jurisdictional mismatch is likely to lead to unintended consequences: a country may well be able to impose obligations on a digital service provider without exercising authority over the physical infrastructure or networks on which that service depends, thus setting the table for a clash between regulatory authority and territorial control.
+B: Part of the problem is legal frameworks across the globe are rooted in territorial assumptions that are rapidly becoming obsolete. States have traditionally exercised authority over critical infrastructure through their control of facilities, personnel, and resources within their borders.
+B: But cloud computing presents a novel arrangement: a service may be delivered in one country while the infrastructure supporting it sits in another. To tackle this emerging challenge, Singapore’s Cybersecurity Act was amended in 2024 to include new obligations for critical digital infrastructure services.
+B: The key requirements came into effect in October 2025. The amended framework distinguishes between cloud computing services that can be delivered from computer systems inside or outside Singapore, and data center facility services that are defined by reference to facilities in the country.
+B: Separate provisions extend certain cybersecurity requirements to systems located overseas but owned in Singapore. In October Singapore also passed a new Digital Infrastructure Act 2026. Next year a new licensing system is expected to be introduced, although its detailed requirements are still very much under construction.
+B: Major digital infrastructure licensing can apply to providers base
+A: Prabowo Says That China and Indonesia Have ‘Overlapping Claims’ in South China Sea.
+B: President Prabowo Subianto said yesterday that Indonesia and Beijing have overlapping claims in the South China Sea, potentially marking a significant shift in the government’s policy toward the maritime disputes. According to the Jakarta Globe, Prabowo discussed the South China Sea in an address to foreign investors in Bali.
+B: “In the South China Sea, in the North Natuna waters, we have overlapping claims with China, with Vietnam,” Prabowo said in the live-streamed speech.
+B: “But my approach is: While respecting each other’s legal cases, let the legal cases go.” He went on to say that resolving the various interlocking disputes in the South China Sea, which is contested between China, Taiwan, Vietnam, the Philippines, Malaysia, and Brunei, could “take 250 years.” This, he said, was the reason for the controversial agreement that Indonesia made with China during Prabowo’s state visit to Beijing in November 2024.
+B: According to the joint statement issued at the close of his visit, the two nations had “reached important common understanding on joint development in areas of overlapping claims” in the South China Sea. Critics immediately pointed out that this appeared to confer recognition on China’s “nine-dash line” claim in the South China Sea.
+B: “I proposed to President Xi Jinping: ‘Your Excellency, in this area of overlapping waters, why don’t we work together? Let’s have joint development,” Prabowo said yesterday.
+B: He added that Xi looked at him for a minute and replied simply, “I like that idea.” Prabowo also revealed to his audience that Indonesia and China had “signed an agreement” related to joint development shortly before traveling to Shenzhen two weeks ago for the APEC Leaders’ Meeting.
+B: The November 2024 agreement appeared to mark a break with Jakarta’s long-established policy on the maritime disputes.
+B: While China insists that Indonesia’s exclusive economic zone (EEZ) and continental shelf around the Natuna Islands overlap with its “nine-dash line,” Indonesia’s Foreign Ministry has long rejected the Chinese claim and does not acknowledge any overlapping jurisdiction with China.
+B: For this reason, it officially considers itself a non-claimant state in the South China Sea and treats its maritime rights around the Natuna Islands as effectively settled under the United Nations Convention on the Law of the Sea (UNCLOS).
+B: In the uproar following the release of the joint statement, Indonesia was forced to clarify that it does not recognize China’s maximalist claims o
+A: US, Philippines Sign 5-Year Agreement to Bolster Critical Infrastructure, Supply Chains.
+B: The United States and the Philippines have signed a five-year economic agreement designed to bolster infrastructure, supply chains, and investment, the U.S. embassy in Manila announced yesterday. The Economic Prosperity and Resilience Strategic Objective Agreement, which was signed by U.S.
+B: Ambassador Lee Lipton and Arsenio Balisacan, the Philippine secretary of economy, planning, and development, will be backed by an initial commitment of over $126 million in U.S. funds, the embassy said in a statement. Under the Agreement, the U.S.
+B: “will partner with the Philippines to advance shared global economic goals, mobilize public and private investments into critical infrastructure… and secure supply chains that connect Philippine production to the United States and other reliable trading partners.” It added that the Agreement “will address risks that undermine economic growth, including illegal, unreported, and unregulated fishing, cyber threats, natural hazards and disasters, and other vulnerabilities to ensure that gains in infrastructure, trade, and investments are sustained and protected.” The Philippine Department of Economy, Planning, and Development said that the agreement will “deepen the partnership between the two countries toward creating a more competitive and resilient economy that can attract greater investments and improve the lives of Filipinos.” The Agreement is a fa
+A: Malaysia Under a Cloud.
+A: 17 Killed in Clashes in Indonesia’s Papua Region Following Independence Protests.
+A: Cambodian PM Orders Investigation Into Nationals Reportedly Duped Into Fighting for Russia in Ukraine.
+A: Now, CNA Asia.
+A: Singapore unlikely to import electricity from Indonesia at proposed 27 US cents per kWh: METI.
+B: Singapore unlikely to import electricity from Indonesia at proposed 27 US cents per kWh: METI The ministry says the proposed price excludes the cost of transmitting electricity to consumers in Singapore, making it significantly more expensive than comparable local electricity prices.
+B: SINGAPORE: The Ministry of Energy, Trade and Industry (METI) on Friday (Dec 4) said that it is unlikely that electricity will be imported from Indonesia at a proposed price of 27 US cents per kilowatt-hour (kWh).
+B: The ministry was responding to remarks by Indonesian Energy Minister Bahlil Lahadalia at a seminar on Dec 2 about the pricing of green electricity exports. According to Bloomberg, Bahlil did not name Singapore, referring instead to a neighbouring country seeking to buy power.
+B: The proposed price, roughly 35 Singapore cents per kWh, does not include the cost of transmitting the electricity to end consumers after it reaches Singapore, a METI spokesperson said. As such, it is not appropriate to compare the proposed price with the regulated household electricity tariff of 28.59 Singapore cents per kWh, before GST.
+B: “To compare like-for-like, the quoted price is much higher than what our businesses or households currently pay, by at least 56 to 72 per cent,” the spokesperson added.
+B: Given that Singapore operates a liberalised electricity market, where price is determined on a willing-buyer-willing-seller basis, electricity consumers in Singapore are unlikely to pay the substantial premium implied by the quoted price, METI said.
+B: “At such prices, it is unlikely that electricity will be imported from Indonesia.” The ministry added that while Singapore remains interested in importing low-carbon electricity from the region, electricity imports must ultimately be commercially viable and cost-competitive for Singapore consumers.
+B: “We will not import electricity at all costs,” the spokesperson said. Bahlil's comments came after Indonesia temporarily reduced natural gas exports to Singapore in October to meet domestic electricity needs. Supplies were fully restored on Nov 12.
+B: In response to media queries at the time, Singapore's Energy Market Authority (EMA) said the total reduction amounted to less than 2 per cent of Singapore's total daily gas demand. Minister for Energy, Trade and Industry (Energy and Industry) Tan See Leng also said that electricity prices were unlikely to be hit by the cuts in the short term.
+A: Malaysia's AirAsia to add carbon surcharge on international routes.
+B: Malaysia's AirAsia to add carbon surcharge on international routes The carbon surcharge applies to all international flights sold and operated by AirAsia, AirAsia X, Thai AirAsia, Thai AirAsia X and Indonesia AirAsia from Jan 15.
+B: Malaysian budget airline AirAsia said on Friday (Dec 4) it will introduce a mandatory carbon surcharge per seat on all international flights from mid-January, to comply with a UN-backed scheme on carbon emission norms.
+B: The carbon surcharge applies to all international flights sold and operated by AirAsia, AirAsia X, Thai AirAsia, Thai AirAsia X and Indonesia AirAsia from Jan 15, the company said. Surcharges are tiered according to carbon emissions generated per passenger.
+B: On short-haul flights operated by AirAsia, the surcharges range from RM2 (US$0.50) to RM6 per passenger, while on long-haul flights operated by AirAsia X, they range from RM5 to RM15 per passenger. Rates are doubled for premium flatbed seats, reflecting the larger seat space occupied and the correspondingly higher emissions per passenger.
+B: The surcharge will be listed as a separate charge during the booking process, so that passengers can view the applicable amount before completing their purchase. In markets where regulators do not permit separate itemisation, the surcharge will be incorporated into the airfare.
+B: The International Civil Aviation Organization, a UN agency, developed the scheme in which airlines will use the funds collected to purchase carbon credits; AirAsia will additionally use the funds to purchase sustainable aviation fuel. According to AirAsia, the surcharges will offset about 30 per cent of per-passenger emissions on average.
+B: Around 130 countries have signed up for the scheme and airlines under their jurisdiction will have to buy credits by the end of January 2028 or face penalties.
+A: BTS' Jin thanks fans in heartfelt letter as ARMYs celebrate his 34th birthday in Bangkok.
+B: BTS' Jin thanks fans in heartfelt letter as ARMYs celebrate his 34th birthday in Bangkok From an onstage birthday celebration at Rajamangala National Stadium to billboards and decorated trucks around Bangkok, ARMYs have gone all out for Jin's birthday, and the 34-year-old responded by thanking fans in a Weverse letter.
+B: Bangkok ARMYs had more than one reason to celebrate BTS' arrival in the Thai capital, as the group's main visual and beloved hyung (eldest member) Jin turned 34 on Friday (Dec 4).
+B: During the opening night of BTS' three-night concert run at Rajamangala National Stadium on Thursday, fans sang Happy Birthday to Mr Worldwide Handsome, as Jin is affectionately known, during an onstage birthday celebration. Fans had also prepared birthday projects for the concert, including banners and pink phone lights in honour of the singer.
+B: And in true ARMY fashion, the celebrations extended well beyond the stadium. On social media, fans in Bangkok have shared photos and videos of birthday advertisements featuring Jin that have popped up across the city.
+B: According to South Korean entertainment outlet Star News, fans arranged a 30m-long electronic billboard near Rajamangala National Stadium, alongside large-screen advertisements at shopping malls including MBK Center and Union Mall. It is not just the stationary billboards either.
+B: Fan groups arranged for trucks decorated with images of Jin to travel around the stadium from Dec 3 to 6, while tuk-tuks carrying birthday advertisements have also been spotted around Bangkok on social media.
+B: Later that night, Jin took to BTS' Weverse community to share a lengthy letter to fans, expressing his gratitude for their love and birthday wishes. “To be honest, I had even forgotten that today was my birthday,” Jin wrote.
+B: “I wonder if I've just grown dull to it with age, as even realising my birthday was approaching felt hazy.” He also reflected on performing for fans and the joy he continues to derive from being onstage.
+B: “Whenever I step on stage, it feels as though I've walked into a movie, and thanks to the love you send me, I don't even feel physically exhausted,” he wrote. “
+A: Malaysia considers delaying start of school year for some students after exam paper leak.
+A: Heightened security in Indonesia’s Papua region as death toll from riots rises to 62.
+A: More than child's play: How traditional games are bringing Indonesian adults together.
+A: Now, Indonesia news.
+A: Indonesia discovers over $200 billion in rare earth reserves, Prabowo says.
+A: At least 62 killed in Indonesia's Papua riots since Tuesday, police say.
+A: Indonesia: Over 60 killed in Papua region riots, thousands displaced.
+A: Prabowo Seeks to Contain Papua Unrest as Deaths Climb to 62.
+A: Indonesia’s Prabowo seeks to contain deadly unrest in Papua.
+A: Riots linked to Papua independence movement in Indonesia kill at least 64.
+A: Now, Southeast Asia news.
+A: Thousands protest in Myanmar against genocide ruling.
+A: Is Myanmar’s military junta gradually gaining legitimacy from the global community?.
+A: The 18th Coordinating Conference for the ASEAN Political-Security Community (ASCCO) convenes at the ASEAN Headquarters/ASEAN Secretariat.
+A: Malaysia sounds ‘Mossad’ alarm, but is it really the target?.
+A: MEA Asserts Primacy Over Foreign Policy After Mizoram CM Reveals Myanmar Junta Sought His Mediation.
+A: Thai appeals court upholds ex-Prime Minister Thaksin's acquittal on royal defamation charge.
+A: That's all for today's briefing. Thank you for listening.
