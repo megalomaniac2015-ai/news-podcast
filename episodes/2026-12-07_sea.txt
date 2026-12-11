@@ -1,0 +1,84 @@
+A: Hello, this is the Southeast Asia News Briefing. Here are the top stories for December 07, 2026.
+A: Now, BBC Asia.
+A: Unconscious man saved from oncoming train in last-second rescue.
+B: Unconscious man saved from oncoming train in last-second rescue Video footage shows the moment an unconscious motorcyclist in Da Nang, Vietnam was pulled from railway tracks mere seconds before a train came through.
+B: The man was riding a motorbike, and was knocked unconscious when he hit a level crossing barrier, falling onto the nearby train tracks. He was rescued by somebody passing by. The motorcyclist was taken to hospital with three broken ribs, according to local media reports.
+A: Now, Al Jazeera.
+A: How Myanmar was finally held accountable for genocide.
+B: The Bottom Line How Myanmar was finally held accountable for genocide Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.
+B: Almost a decade after horrific attacks began targeting the Rohingya people of Myanmar, the International Court of Justice (ICJ) has found Myanmar guilty of genocide. Arsalan Suleman was lead counsel for The Gambia, which brought the case before the court.
+B: He tells host Steve Clemons that while “international justice is not perfect”, it provides a path to push back against governments that “don’t want accountability for their actions… and prefer impunity”.
+B: The majority of the Rohingya now live as refugees in neighbouring Bangladesh, and it remains to be seen whether Myanmar will abide by the court’s order to allow them to return to their homeland.
+A: Flash floods tear through villages in Indonesia’s Aceh.
+B: Flash floods tear through villages in Indonesia’s Aceh NewsFeed Flash floods tear through villages in Indonesia’s Aceh Flash floods and landslides have struck Indonesia’s Aceh province again, a year after devastating floods swept across Sumatra.
+B: Al Jazeera spoke to residents who are appealing for government help after the floods destroyed homes and places of worship. Published On 6 Dec 2026
+A: Now, The Diplomat.
+A: The Borders of Asia’s Digital Infrastructure: Can Singapore Regulate What It Does Not Own?.
+B: For all of its seemingly borderless nature, the cloud has a geography problem. Singapore’s ambition to remain Southeast Asia’s leading hub for cloud computing and artificial intelligence means that the borders of the country’s digital infrastructure are increasingly getting blurred.
+B: Across the Causeway, in no small part owing to constraints on Singaporean land and energy, the neighboring Malaysian state of Johor has for years been experiencing a rapid growth of data center capacity. So far, so neighborly.
+B: But this expansion means that countries with different regulatory regimes are becoming increasingly intertwined: computing infrastructure may sit in Malaysia while the services it supports are used in Singapore, raising the question of how far a country can regulate an essential digital service it obviously does not fully control.
+B: The idea is sound.
+B: Yet the emerging jurisdictional mismatch is likely to lead to unintended consequences: a country may well be able to impose obligations on a digital service provider without exercising authority over the physical infrastructure or networks on which that service depends, thus setting the table for a clash between regulatory authority and territorial control.
+B: Part of the problem is legal frameworks across the globe are rooted in territorial assumptions that are rapidly becoming obsolete. States have traditionally exercised authority over critical infrastructure through their control of facilities, personnel, and resources within their borders.
+B: But cloud computing presents a novel arrangement: a service may be delivered in one country while the infrastructure supporting it sits in another. To tackle this emerging challenge, Singapore’s Cybersecurity Act was amended in 2024 to include new obligations for critical digital infrastructure services.
+B: The key requirements came into effect in October 2025. The amended framework distinguishes between cloud computing services that can be delivered from computer systems inside or outside Singapore, and data center facility services that are defined by reference to facilities in the country.
+B: Separate provisions extend certain cybersecurity requirements to systems located overseas but owned in Singapore. In October Singapore also passed a new Digital Infrastructure Act 2026. Next year a new licensing system is expected to be introduced, although its detailed requirements are still very much under construction.
+B: Major digital infrastructure licensing can apply to providers base
+A: Prabowo Says That China and Indonesia Have ‘Overlapping Claims’ in South China Sea.
+B: President Prabowo Subianto said yesterday that Indonesia and Beijing have overlapping claims in the South China Sea, potentially marking a significant shift in the government’s policy toward the maritime disputes. According to the Jakarta Globe, Prabowo discussed the South China Sea in an address to foreign investors in Bali.
+B: “In the South China Sea, in the North Natuna waters, we have overlapping claims with China, with Vietnam,” Prabowo said in the live-streamed speech.
+B: “But my approach is: While respecting each other’s legal cases, let the legal cases go.” He went on to say that resolving the various interlocking disputes in the South China Sea, which is contested between China, Taiwan, Vietnam, the Philippines, Malaysia, and Brunei, could “take 250 years.” This, he said, was the reason for the controversial agreement that Indonesia made with China during Prabowo’s state visit to Beijing in November 2024.
+B: According to the joint statement issued at the close of his visit, the two nations had “reached important common understanding on joint development in areas of overlapping claims” in the South China Sea. Critics immediately pointed out that this appeared to confer recognition on China’s “nine-dash line” claim in the South China Sea.
+B: “I proposed to President Xi Jinping: ‘Your Excellency, in this area of overlapping waters, why don’t we work together? Let’s have joint development,” Prabowo said yesterday.
+B: He added that Xi looked at him for a minute and replied simply, “I like that idea.” Prabowo also revealed to his audience that Indonesia and China had “signed an agreement” related to joint development shortly before traveling to Shenzhen two weeks ago for the APEC Leaders’ Meeting.
+B: The November 2024 agreement appeared to mark a break with Jakarta’s long-established policy on the maritime disputes.
+B: While China insists that Indonesia’s exclusive economic zone (EEZ) and continental shelf around the Natuna Islands overlap with its “nine-dash line,” Indonesia’s Foreign Ministry has long rejected the Chinese claim and does not acknowledge any overlapping jurisdiction with China.
+B: For this reason, it officially considers itself a non-claimant state in the South China Sea and treats its maritime rights around the Natuna Islands as effectively settled under the United Nations Convention on the Law of the Sea (UNCLOS).
+B: In the uproar following the release of the joint statement, Indonesia was forced to clarify that it does not recognize China’s maximalist claims o
+A: US, Philippines Sign 5-Year Agreement to Bolster Critical Infrastructure, Supply Chains.
+B: The United States and the Philippines have signed a five-year economic agreement designed to bolster infrastructure, supply chains, and investment, the U.S. embassy in Manila announced yesterday. The Economic Prosperity and Resilience Strategic Objective Agreement, which was signed by U.S. Ambassador Lee Lipton and Arsenio Balisaca
+A: Malaysia Under a Cloud.
+A: 17 Killed in Clashes in Indonesia’s Papua Region Following Independence Protests.
+A: Cambodian PM Orders Investigation Into Nationals Reportedly Duped Into Fighting for Russia in Ukraine.
+A: Now, CNA Asia.
+A: South Korean minister nominee apologises for Singapore remarks.
+B: South Korean minister nominee apologises for Singapore remarks SEOUL: South Korea's nominee for interior minister apologised on Sunday (Dec 6) for past comments describing Singapore as home to the world's "dirtiest races".
+B: Lawmaker Han Jun-ho, a former television anchor, was nominated by Korean President Lee Jae Myung to lead the ministry responsible for public safety and policies supporting foreign residents. Local media reported on Friday that Han made the remarks about Singapore during a 2011 interview with a blog run by broadcaster MBC.
+B: "Singapore is home to people of Chinese, Malaysian and Indian descent. It's a country where the dirtiest races in the world live together, and yet it's clean, isn't it?" Han said at the time. "Actually, Singaporeans aren't that smart.
+B: The South Korean students studying there are smarter," he said, adding that he was curious about the island nation's economic growth despite what he saw as obstacles.
+B: In a brief statement to AFP, Han said on Sunday, "I apologise for having used ill-considered language during the interview." Opposition lawmakers have urged President Lee to withdraw Han's nomination, calling him unfit to lead the ministry.
+B: "Treating all people with equal respect is a fundamental requirement for an interior minister responsible for fostering cohesion in a multicultural society," lawmaker Lee Jun-seok wrote on Facebook on Saturday. "Withdraw Han's nomination and demonstrate that South Korea stands by the principle that such racism will not be tolerated," he added.
+B: Han also faces allegations of discrepancies in his academic and professional credentials. The Korea Herald reported on Sunday that the questions surrounding Han's credentials included an omission in his education history and conflicting accounts of his personal background.
+B: Han's team attributed the discrepancies to misunderstandings and errors in recollection, while the opposition People Power Party said it was preparing a criminal complaint. He faces a parliamentary confirmation hearing, though lawmakers' approval is not required for his appointment.
+B: If appointed, the 52-year-old would oversee policies supporting foreign residents and a recently established agency tasked with investigating serious crimes, including corruption and financial offences.
+A: Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions.
+B: Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions Investment, Trade and Industry Minister Johari Abdul Ghani and Finance Minister II Ameer Hamzah have been instructed to ascertain the impact of United States chip export restrictions on Malaysia’s semiconductor industry.
+B: KUALA LUMPUR: Malaysia Prime Minister Anwar Ibrahim has assigned two ministers to engage directly with semiconductor manufacturers to assess the impact of United States chip export restrictions on Malaysia’s semiconductor industry.
+B: Speaking at the Yakin Madani programme at Dataran Merdeka square in Kuala Lumpur on Sunday (Dec 6), Anwar said Investment, Trade and Industry Minister Johari Abdul Ghani and Finance Minister II Ameer Hamzah had been instructed to ascertain the implications of the restrictions, given that tens of thousands of workers could be affected.
+B: “I have asked the Investment, Trade and Industry Minister and Finance Minister II to engage directly with chip manufacturers and ask them about the impact, as tens of thousands of workers will be affected,” said Anwar, adding that the situation remained under control for now and that negotiations were ongoing.
+B: Johari previously served as Malaysia's Finance Minister II from 2016 to 2018 under former prime minister Najib Razak. He was most recently Minister of Plantation and Commodities before taking over the investment, trade and industry portfolio in December 2025.
+B: Amir Hamzah became Finance Minister II in December 2023 after serving as chief executive of the Employees Provident Fund (EPF) since 2021. Anwar said the issue had also been raised during his meeting with Singapore Prime Minister Lawrence Wong, who visited Ipoh recently for the 13th Singapore-Malaysia Leaders’ Retreat.
+B: “As friendly nations and partners, we have begun discussions on how we can address this together,” he said. Anwar added that he might also have an opportunity to discuss the matter with Indonesian President Prabowo Subianto, who could make a brief visit to Malaysia in the coming days, although the visit had yet to be confirmed.
+B: He said a coordinated ASEAN position would strengthen the bloc's negotiating position with other countries. “When ASEAN countries move forward and adopt a common position, it strengthens our arguments when dealing with other countries,” he said.
+B: Anwar highlighted the growing importance of the semiconductor and chip industries to Malaysia's economy, saying the sector involved tens of billions of ringgit. He
+A: Malaysia, Qatar seeking to expand defence cooperation.
+B: Malaysia, Qatar seeking to expand defence cooperation Malaysia's Deputy Prime Minister Ahmad Zahid Hamidi said areas of cooperation would include technology, training and manufacturing and a proposal to hold the inaugural meeting of the Joint Defence Cooperation Committee in Kuala Lumpur next year.
+B: DOHA: Malaysia and Qatar are seeking to expand defence cooperation in areas including technology, training and manufacturing, according to Malaysia’s Deputy Prime Minister Ahmad Zahid Hamidi. This includes a proposal to hold the inaugura
+A: SIA, Malaysia Airlines to let eligible passengers switch to earlier flights across carriers on Singapore-KL route from 2027.
+A: Watch: Singapore PM Wong and Malaysia PM Anwar hold joint press conference in Ipoh.
+A: Global stars boost local economies as Southeast Asia emerges as an international concert hub.
+A: Now, Indonesia news.
+A: Prabowo’s South China Sea Gamble – OpEd.
+A: Divisions persist on mechanism to select Gibran’s successor.
+A: Prabowo Claims His Administration Has Created Over 5 Million Jobs in Two Years.
+A: Prabowo links resource development to Indonesias growth prospect.
+A: Indonesia’s ex-president Joko Widodo denies involvement in treason and Prabowo wiretapping cases.
+A: Indonesian farmers are cementing their feet to protest.
+A: Now, Southeast Asia news.
+A: Iranian President Calls for Stronger Ties with Thailand.
+A: Nida poll puts Anutin, Suphajee and Chaichanok in censure spotlight.
+A: Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite.
+A: Twelve Years After MH370 Vanished, What Do We Really Know?.
+A: Vietnam rail rescue gets old friends back on track.
+A: Search for missing Malaysia Airlines flight MH370 resumes after more than 12 years.
+A: That's all for today's briefing. Thank you for listening.

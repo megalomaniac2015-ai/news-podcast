@@ -1,0 +1,81 @@
+A: Hello, this is the Southeast Asia News Briefing. Here are the top stories for December 06, 2026.
+A: Now, BBC Asia.
+A: Unconscious man saved from oncoming train in last-second rescue.
+B: Unconscious man saved from oncoming train in last-second rescue Video footage shows the moment an unconscious motorcyclist in Da Nang, Vietnam was pulled from railway tracks mere seconds before a train came through.
+B: The man was riding a motorbike, and was knocked unconscious when he hit a level crossing barrier, falling onto the nearby train tracks. He was rescued by somebody passing by. The motorcyclist was taken to hospital with three broken ribs, according to local media reports.
+A: Now, The Diplomat.
+A: The Borders of Asia’s Digital Infrastructure: Can Singapore Regulate What It Does Not Own?.
+B: For all of its seemingly borderless nature, the cloud has a geography problem. Singapore’s ambition to remain Southeast Asia’s leading hub for cloud computing and artificial intelligence means that the borders of the country’s digital infrastructure are increasingly getting blurred.
+B: Across the Causeway, in no small part owing to constraints on Singaporean land and energy, the neighboring Malaysian state of Johor has for years been experiencing a rapid growth of data center capacity. So far, so neighborly.
+B: But this expansion means that countries with different regulatory regimes are becoming increasingly intertwined: computing infrastructure may sit in Malaysia while the services it supports are used in Singapore, raising the question of how far a country can regulate an essential digital service it obviously does not fully control.
+B: The idea is sound.
+B: Yet the emerging jurisdictional mismatch is likely to lead to unintended consequences: a country may well be able to impose obligations on a digital service provider without exercising authority over the physical infrastructure or networks on which that service depends, thus setting the table for a clash between regulatory authority and territorial control.
+B: Part of the problem is legal frameworks across the globe are rooted in territorial assumptions that are rapidly becoming obsolete. States have traditionally exercised authority over critical infrastructure through their control of facilities, personnel, and resources within their borders.
+B: But cloud computing presents a novel arrangement: a service may be delivered in one country while the infrastructure supporting it sits in another. To tackle this emerging challenge, Singapore’s Cybersecurity Act was amended in 2024 to include new obligations for critical digital infrastructure services.
+B: The key requirements came into effect in October 2025. The amended framework distinguishes between cloud computing services that can be delivered from computer systems inside or outside Singapore, and data center facility services that are defined by reference to facilities in the country.
+B: Separate provisions extend certain cybersecurity requirements to systems located overseas but owned in Singapore. In October Singapore also passed a new Digital Infrastructure Act 2026. Next year a new licensing system is expected to be introduced, although its detailed requirements are still very much under construction.
+B: Major digital infrastructure licensing can apply to providers base
+A: Prabowo Says That China and Indonesia Have ‘Overlapping Claims’ in South China Sea.
+B: President Prabowo Subianto said yesterday that Indonesia and Beijing have overlapping claims in the South China Sea, potentially marking a significant shift in the government’s policy toward the maritime disputes. According to the Jakarta Globe, Prabowo discussed the South China Sea in an address to foreign investors in Bali.
+B: “In the South China Sea, in the North Natuna waters, we have overlapping claims with China, with Vietnam,” Prabowo said in the live-streamed speech.
+B: “But my approach is: While respecting each other’s legal cases, let the legal cases go.” He went on to say that resolving the various interlocking disputes in the South China Sea, which is contested between China, Taiwan, Vietnam, the Philippines, Malaysia, and Brunei, could “take 250 years.” This, he said, was the reason for the controversial agreement that Indonesia made with China during Prabowo’s state visit to Beijing in November 2024.
+B: According to the joint statement issued at the close of his visit, the two nations had “reached important common understanding on joint development in areas of overlapping claims” in the South China Sea. Critics immediately pointed out that this appeared to confer recognition on China’s “nine-dash line” claim in the South China Sea.
+B: “I proposed to President Xi Jinping: ‘Your Excellency, in this area of overlapping waters, why don’t we work together? Let’s have joint development,” Prabowo said yesterday.
+B: He added that Xi looked at him for a minute and replied simply, “I like that idea.” Prabowo also revealed to his audience that Indonesia and China had “signed an agreement” related to joint development shortly before traveling to Shenzhen two weeks ago for the APEC Leaders’ Meeting.
+B: The November 2024 agreement appeared to mark a break with Jakarta’s long-established policy on the maritime disputes.
+B: While China insists that Indonesia’s exclusive economic zone (EEZ) and continental shelf around the Natuna Islands overlap with its “nine-dash line,” Indonesia’s Foreign Ministry has long rejected the Chinese claim and does not acknowledge any overlapping jurisdiction with China.
+B: For this reason, it officially considers itself a non-claimant state in the South China Sea and treats its maritime rights around the Natuna Islands as effectively settled under the United Nations Convention on the Law of the Sea (UNCLOS).
+B: In the uproar following the release of the joint statement, Indonesia was forced to clarify that it does not recognize China’s maximalist claims o
+A: US, Philippines Sign 5-Year Agreement to Bolster Critical Infrastructure, Supply Chains.
+B: The United States and the Philippines have signed a five-year economic agreement designed to bolster infrastructure, supply chains, and investment, the U.S. embassy in Manila announced yesterday. The Economic Prosperity and Resilience Strategic Objective Agreement, which was signed by U.S.
+B: Ambassador Lee Lipton and Arsenio Balisacan, the Philippine secretary of economy, planning, and development, will be backed by an initial commitment of over $126 million in U.S. funds, the embassy said in a statement. Under the Agreement, the U.S.
+B: “will partner with the Philippines to advance shared global economic goals, mobilize public and private investments into critical infrastructure… and secure supply chains that connect Philippine production to the United States and other reliable trading partners.” It added that the Agreement “will address risks that undermine economic growth, including illegal, unreported, and unregulated fishing, cyber threats, natural hazards and disasters, and other vulnerabilities to ensure that gains in infrastructure, trade, and investments are sustained and protected.” The Philippine Department of Economy, Planning, and Development said that the agreement will “deepen the partnership between the two countries toward creating a more competitive and resilient economy that can attract greater investments and improve the lives of Filipinos.” The Agreement is a fa
+A: Malaysia Under a Cloud.
+A: 17 Killed in Clashes in Indonesia’s Papua Region Following Independence Protests.
+A: Cambodian PM Orders Investigation Into Nationals Reportedly Duped Into Fighting for Russia in Ukraine.
+A: Now, CNA Asia.
+A: SIA, Malaysia Airlines to let eligible passengers switch to earlier flights across carriers on Singapore-KL route from 2027.
+B: SIA, Malaysia Airlines to let eligible passengers switch to earlier flights across carriers on Singapore-KL route from 2027 The planned arrangement will give travellers greater flexibility if their plans change, says Prime Minister Lawrence Wong at a joint press conference with his Malaysian counterpart Anwar Ibrahim at their leaders’ retreat in Ipoh.
+B: SINGAPORE: Eligible travellers flying between Singapore and Kuala Lumpur will be able to switch to an earlier flight on either Singapore Airlines (SIA) or Malaysia Airlines if their plans change, under a new arrangement the two national carriers are working to introduce in early 2027.
+B: Prime Minister Lawrence Wong announced the “enhanced fare arrangement” on Saturday (Dec 5), during a joint press conference with his Malaysian counterpart Anwar Ibrahim at the 13th Singapore-Malaysia Leaders’ Retreat in Ipoh. It will allow eligible travellers to switch to an earlier flight on either airline if their plans change, he said.
+B: "It is yet another practical improvement that will benefit the many people travelling between Singapore and KL,” Mr Wong said. The arrangement is part of efforts by both countries to improve cross-border connectivity. Further details will be announced in early 2027, said SIA.
+B: “This is part of the airlines’ joint business partnership, which was launched in June 2026 and helps to strengthen connectivity between Singapore and Malaysia, while supporting closer economic, business and people-to-people ties between the two countries,” an SIA spokesperson said.
+B: Aviation observer Chen Chuanren, Asia editor at Aviation Week, described the planned arrangement as unique, noting that airlines typically allow such flexibility only within their own groups or among affiliated carriers.
+B: "For two different airlines to do so is quite unique," he told CNA, noting other areas of cooperation such as allowing passengers to earn loyalty points across the airlines' respective programmes on selected flights.
+B: "These efforts lay the road to integrate both airlines' booking and operating systems, thus ensuring efforts like this announcement to be easily implemented," he added. The Singapore-Kuala Lumpur route is also one of the world's busiest international air routes, with around 52,686 one-way seats offered weekly, according to data cited by Mr Chen.
+B: SIA and Malaysia Airlines together account for 39.5 per cent of the market, he said. Aviation sector observer Desmond Ross, managing director at Avior Aviation Solutions, we
+A: Watch: Singapore PM Wong and Malaysia PM Anwar hold joint press conference in Ipoh.
+B: Watch: Singapore PM Wong and Malaysia PM Anwar hold joint press conference in Ipoh Singapore Prime Minister Lawrence Wong is in Ipoh, Perak on Saturday (Dec 5) for the 13th Malaysia-Singapore Leaders’ Retreat hosted by his Malaysian counterpart Anwar Ibrahim.
+B: SINGAPORE: Prime Minister Lawrence Wong is in Ipoh, Perak on Saturday (Dec 5) for the 13th Malaysia-Singapore Leaders’ Retreat hosted by his Malaysian counterpart Anwar Ibrahim.
+B: The annual retreat is a key platform for the prime ministers of Singapore and Malaysia to review bilateral relations and discuss how both countries can strengthen cooperation for mutual benefit, Singapore’s Prime Minister's Office (PMO) said on Thursday. The leaders addressed the media after their meeting. Watch it here.
+A: How Singapore’s virus hunters are tracking deadly diseases before they reach our shores.
+B: How Singapore’s virus hunters are tracking deadly diseases before they reach our shores As a Chinese man nearly dies from an emerging virus, the series, Outbreak, finds out how researchers are joining forces across borders to understand unfamiliar pathogens, develop treatments and prepare for future outbreaks.
+B: HANGZHOU/ANTANANARIVO/ISLAMABAD/SINGAPORE: A doctor at his local hospital in Ningbo, China, said he was “as good as dead”. His best chance of survival — a one-in-10 chance, he recalled being told — was to go to the First Affiliated Hospital, Zhejiang University School of Medicine (FAHZU), in Hangzhou.
+B: So he was sent there, “completely disoriented” and “definitely anxious”. The patient, who wished to be known by his surname, Feng, ended up in the intensive care unit for 31 days. He was found to be infected with the Severe Fever with Thrombocytopenia Syndrome virus (SFTSV).
+B: The virus is mainly spread through tick bites, which was what he reported had happened to him. “I was bitten by the ticks on my dog,” said Feng, who saw a tick and “went to squash it”. It was only later, as he was having a meal at home and felt pain in his scalp, that he “realised something was wrong”.
+B: The SFTSV was first identified in China in 2009, and it is a virus Singapore cannot ignore, warned investigators at the Agency for Science, Technology and Research Infectious Diseases Labs (A*STAR IDL).
+B: From recent trends they have seen, the pathogen is “travelling down” Asia, for example to Vietnam and Thailand, cited A*STAR IDL principal investigator Chan Yi Hao.
+B: His fellow principal investigator Lum Fok Moon added: “There’s this potential (for) SFTSV (to) eventually reach the shores of Singapore.” So, with the A*STAR IDL and FAHZU officially opening a joint laboratory in October to advance research in infectious diseases, one of their first collaborative studies is on the SFTSV.
+B: “We still don’t understand the disease mechanism completely,” said Xu Kaijin, deputy director of the China-Singapore Belt and Road Joint Laboratory on Translational Infection Biology for Diagnostics and Therapies. There is currently no approved SFTS vaccine, and treatment options remain limited.
+B: While some patients experience mild symptoms, others develop severe symptoms. Among those whose brain and central nervous system have been affected, such as Feng, “almost half might not survive”, added the professor. With the joint lab, Singapore’s investigators have gained access to their Chinese counterparts’ clin
+A: Global stars boost local economies as Southeast Asia emerges as an international concert hub.
+B: Global stars boost local economies as Southeast Asia emerges as an international concert hub A growing number of international music acts making Southeast Asia a key tour destination is injecting millions of dollars into local economies.
+B: BALI: From American superstar rapper Kanye West to K-pop powerhouse BTS, a growing number of global music acts are making Southeast Asia a key stop on their world tours, unlocking significant economic opportunities across multiple sectors.
+B: Tickets for these concerts, which can range from US$100 to well over US$1,000, often sell out within hours, several months in advance. Some acts can draw thousand
+A: Singapore unlikely to import electricity from Indonesia at proposed 27 US cents per kWh: METI.
+A: Malaysia's AirAsia to add carbon surcharge on international routes.
+A: Now, Indonesia news.
+A: Indonesia discovers over $200 billion in rare earth reserves, Prabowo says.
+A: At least 62 killed in Indonesia's Papua riots since Tuesday, police say.
+A: Indonesia: Over 60 killed in Papua region riots, thousands displaced.
+A: Prabowo Seeks to Contain Papua Unrest as Deaths Climb to 62.
+A: Indonesia’s Prabowo seeks to contain deadly unrest in Papua.
+A: Riots linked to Papua independence movement in Indonesia kill at least 64.
+A: Now, Southeast Asia news.
+A: Iranian President Calls for Stronger Ties with Thailand.
+A: Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite.
+A: Vietnam rail rescue gets old friends back on track.
+A: President Tokayev congratulates King of Thailand on National Day.
+A: Fractured Loyalties: Why Malay-Bumiputera Acceptance and Polarization Are Reshaping Malaysia’s Political Fault Lines.
+A: Thousands protest in Myanmar against genocide ruling.
+A: That's all for today's briefing. Thank you for listening.
