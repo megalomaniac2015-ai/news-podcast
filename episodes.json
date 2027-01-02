@@ -1,0 +1,114 @@
+[
+ {
+  "date": "2027-01-02",
+  "ed": "korea",
+  "part": 1,
+  "parts": 1,
+  "file": "2027-01-02_korea_1.mp3",
+  "bytes": 12980592
+ },
+ {
+  "date": "2027-01-02",
+  "ed": "sea",
+  "part": 1,
+  "parts": 1,
+  "file": "2027-01-02_sea_1.mp3",
+  "bytes": 6004944
+ },
+ {
+  "date": "2027-01-01",
+  "ed": "korea",
+  "part": 1,
+  "parts": 1,
+  "file": "2027-01-01_korea_1.mp3",
+  "bytes": 13301136
+ },
+ {
+  "date": "2027-01-01",
+  "ed": "sea",
+  "part": 1,
+  "parts": 1,
+  "file": "2027-01-01_sea_1.mp3",
+  "bytes": 5520240
+ },
+ {
+  "date": "2026-12-31",
+  "ed": "korea",
+  "part": 1,
+  "parts": 1,
+  "file": "2026-12-31_korea_1.mp3",
+  "bytes": 11860128
+ },
+ {
+  "date": "2026-12-31",
+  "ed": "sea",
+  "part": 1,
+  "parts": 1,
+  "file": "2026-12-31_sea_1.mp3",
+  "bytes": 5881680
+ },
+ {
+  "date": "2026-12-30",
+  "ed": "korea",
+  "part": 1,
+  "parts": 1,
+  "file": "2026-12-30_korea_1.mp3",
+  "bytes": 12846096
+ },
+ {
+  "date": "2026-12-30",
+  "ed": "sea",
+  "part": 1,
+  "parts": 1,
+  "file": "2026-12-30_sea_1.mp3",
+  "bytes": 6020208
+ },
+ {
+  "date": "2026-12-29",
+  "ed": "korea",
+  "part": 1,
+  "parts": 1,
+  "file": "2026-12-29_korea_1.mp3",
+  "bytes": 13135104
+ },
+ {
+  "date": "2026-12-29",
+  "ed": "sea",
+  "part": 1,
+  "parts": 1,
+  "file": "2026-12-29_sea_1.mp3",
+  "bytes": 7337808
+ },
+ {
+  "date": "2026-12-28",
+  "ed": "korea",
+  "part": 1,
+  "parts": 1,
+  "file": "2026-12-28_korea_1.mp3",
+  "bytes": 14014656
+ },
+ {
+  "date": "2026-12-28",
+  "ed": "sea",
+  "part": 1,
+  "parts": 1,
+  "file": "2026-12-28_sea_1.mp3",
+  "bytes": 6385104
+ },
+ {
+  "date": "2026-12-27",
+  "ed": "korea",
+  "part": 1,
+  "parts": 1,
+  "file": "2026-12-27_korea_1.mp3",
+  "bytes": 12786336
+ },
+ {
+  "date": "2026-12-27",
+  "ed": "sea",
+  "part": 1,
+  "parts": 1,
+  "file": "2026-12-27_sea_1.mp3",
+  "bytes": 5824512
+ }
+]
